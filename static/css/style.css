@@ -1,0 +1,339 @@
+/* ViLoMem Project Page Styles */
+
+:root {
+  --primary-color: #4a90d9;
+  --vilomem-color: #e74c3c;
+  --text-color: #363636;
+  --bg-light: #fafafa;
+  --bg-section: #f8f9fa;
+  --highlight-gold: #fffbeb;
+  --highlight-blue: #f0f7ff;
+  --border-light: #e8e8e8;
+}
+
+body {
+  font-family: 'Noto Sans', sans-serif;
+  background-color: #fff;
+}
+
+/* Hero Section */
+.hero-body {
+  padding: 2rem 1.5rem 1.5rem;
+}
+
+.publication-title {
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 700;
+  line-height: 1.3;
+  font-size: 2.2rem !important;
+  margin-bottom: 1rem;
+}
+
+.vilomem {
+  color: var(--vilomem-color);
+  font-weight: 800;
+}
+
+.publication-authors {
+  margin-top: 0.6rem;
+  line-height: 1.8;
+}
+
+.author-block {
+  display: inline-block;
+  margin-right: 0.3rem;
+}
+
+.author-block a {
+  color: var(--text-color);
+}
+
+.author-block a:hover {
+  color: var(--primary-color);
+}
+
+.affiliations {
+  margin-top: 0.5rem;
+}
+
+.affiliations .author-block {
+  margin-right: 1rem;
+}
+
+/* Publication Links */
+.publication-links {
+  margin-top: 1rem;
+}
+
+.link-block {
+  margin: 0 0.25rem;
+}
+
+.external-link {
+  font-weight: 500;
+}
+
+.button.is-dark {
+  background-color: #363636;
+  transition: all 0.25s ease;
+}
+
+.button.is-dark:hover {
+  background-color: var(--primary-color);
+  transform: translateY(-2px);
+}
+
+/* Teaser Section */
+.hero.teaser {
+  padding-bottom: 1.5rem;
+}
+
+.hero.teaser .hero-body {
+  padding-top: 0;
+  padding-bottom: 1rem;
+}
+
+.hero.teaser .teaser-image img {
+  max-width: 75%;
+  margin: 0 auto;
+  display: block;
+}
+
+.hero.teaser .subtitle {
+  font-size: 0.95rem;
+  margin-top: 1rem;
+  line-height: 1.6;
+  padding: 0 1rem;
+  color: #555;
+}
+
+/* Section Styles */
+.section {
+  padding: 2rem 1.5rem;
+}
+
+.section:nth-child(even) {
+  background-color: var(--bg-section);
+}
+
+h2.title.is-3 {
+  font-family: 'Google Sans', sans-serif;
+  margin-bottom: 1.2rem;
+  font-size: 1.6rem;
+}
+
+h2.title.is-3::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 3px;
+  background-color: var(--vilomem-color);
+  margin: 0.6rem auto 0;
+}
+
+h3.title.is-4 {
+  font-family: 'Google Sans', sans-serif;
+  margin-top: 1rem;
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+
+/* Content Styles */
+.content p {
+  line-height: 1.7;
+  margin-bottom: 0.8rem;
+}
+
+.content ul {
+  margin-left: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+.content ul li {
+  margin-bottom: 0.4rem;
+  line-height: 1.6;
+}
+
+.method-details {
+  margin-top: 1rem;
+}
+
+.key-findings {
+  margin-top: 1rem;
+}
+
+.analysis-content {
+  margin-top: 1rem;
+}
+
+/* Table Styles - Light Theme */
+.table-container {
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.results-table {
+  font-size: 0.85rem;
+  border-collapse: collapse;
+  background: white;
+}
+
+.results-table th {
+  background-color: #f5f7fa !important;
+  color: var(--text-color) !important;
+  font-weight: 600;
+  text-align: center !important;
+  padding: 0.7rem 0.5rem !important;
+  border-bottom: 2px solid #ddd !important;
+  white-space: nowrap;
+}
+
+.results-table td {
+  text-align: center !important;
+  vertical-align: middle !important;
+  padding: 0.5rem 0.5rem !important;
+  border-color: #eee;
+}
+
+.results-table td:first-child {
+  text-align: left !important;
+  white-space: nowrap;
+  font-size: 0.82rem;
+}
+
+.results-table tbody tr:hover {
+  background-color: #fafafa;
+}
+
+/* Highlighted Rows - ViLoMem results */
+.results-table tr.is-highlighted {
+  background-color: var(--highlight-gold) !important;
+}
+
+.results-table tr.is-highlighted:hover {
+  background-color: #fff8dc !important;
+}
+
+/* Cross-model results */
+.results-table tr.is-cross {
+  background-color: var(--highlight-blue) !important;
+}
+
+.results-table tr.is-cross:hover {
+  background-color: #e8f4ff !important;
+}
+
+/* Section divider row */
+.results-table tr.section-divider td {
+  background-color: #f0f0f0 !important;
+  padding: 0.2rem !important;
+  height: 4px;
+}
+
+/* Figure Styles */
+figure.image {
+  margin: 1rem auto;
+  text-align: center;
+}
+
+figure.image img,
+figure.image embed {
+  max-width: 100%;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+figure.image:hover img,
+figure.image:hover embed {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transition: box-shadow 0.3s ease;
+}
+
+/* BibTeX */
+#BibTeX {
+  padding: 1.5rem;
+}
+
+#BibTeX pre {
+  background-color: #f8f8f8;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  border: 1px solid #e8e8e8;
+}
+
+#BibTeX code {
+  background-color: transparent;
+  color: var(--text-color);
+}
+
+#BibTeX h2.title::after {
+  display: none;
+}
+
+/* Footer */
+.footer {
+  padding: 1.5rem;
+  background-color: var(--bg-light);
+}
+
+.footer a {
+  color: var(--primary-color);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .publication-title {
+    font-size: 1.4rem !important;
+  }
+
+  .hero.teaser .subtitle {
+    padding: 0;
+    font-size: 0.85rem;
+  }
+
+  .results-table {
+    font-size: 0.7rem;
+  }
+
+  .results-table th,
+  .results-table td {
+    padding: 0.4rem 0.3rem !important;
+  }
+
+  .section {
+    padding: 1.5rem 1rem;
+  }
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Container max width adjustment */
+.container.is-max-desktop {
+  max-width: 960px;
+}
+
+/* Highlight Box */
+.highlight-box {
+  background: linear-gradient(135deg, #fffbeb 0%, #fff8dc 100%);
+  border-left: 3px solid var(--vilomem-color);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Columns spacing */
+.columns {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* Strong text styling */
+strong {
+  color: #2c3e50;
+}
