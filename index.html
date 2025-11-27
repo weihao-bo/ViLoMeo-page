@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ViLoMem: Agentic Learner with Grow-and-Refine Multimodal Semantic Memory</title>
 
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
@@ -19,7 +19,8 @@
   <div class="hero-body">
     <div class="container is-max-desktop">
       <div class="columns is-centered">
-        <div class="column has-text-centered">
+        <div class="column has-text-left">
+
           <h1 class="title is-1 publication-title">
             <span class="vilomem">ViLoMem</span>: Agentic Learner with Grow-and-Refine Multimodal Semantic Memory
           </h1>
@@ -35,7 +36,7 @@
             <span class="author-block">Wei He<sup>2</sup>,</span>
             <span class="author-block">Xiaofan Li<sup>2</sup>,</span>
             <span class="author-block">Na Zhao<sup>4</sup>,</span>
-            <span class="author-block">Jingdong Wang<sup>2</sup>,</span>
+            <span class="author-block">Jingdong Wang<sup>2‡</sup>,</span>
             <span class="author-block">Zechao Li<sup>1†</sup></span>
           </div>
 
@@ -46,14 +47,15 @@
             <span class="author-block"><sup>4</sup>Singapore University of Technology and Design</span>
           </div>
           <div class="is-size-7 publication-authors" style="margin-top: 3px;">
-            <span class="author-block"><sup>†</sup>Corresponding author</span>
+            <span class="author-block"><sup>‡</sup>Project Leader</span>
+            <span class="author-block" style="margin-left: 1rem;"><sup>†</sup>Corresponding author</span>
           </div>
 
-          <div class="column has-text-centered">
+          <div class="column has-text-left" style="padding-left: 0;">
             <div class="publication-links">
               <!-- arXiv Link -->
               <span class="link-block">
-                <a href="https://arxiv.org/abs/2511.21678" class="external-link button is-normal is-rounded is-dark">
+                <a href="https://arxiv.org/abs/2511.21678" class="external-link button is-normal is-rounded is-arxiv">
                   <span class="icon"><i class="ai ai-arxiv"></i></span>
                   <span>arXiv</span>
                 </a>
@@ -67,6 +69,7 @@
               </span>
             </div>
           </div>
+
         </div>
       </div>
     </div>
@@ -80,20 +83,39 @@
       <figure class="image teaser-image">
         <img src="static/images/motivation-1.png" alt="Motivation: Multimodal Semantic Memory Enables Progressive Learning">
       </figure>
-      <h2 class="subtitle has-text-centered">
+      <h2 class="subtitle has-text-left">
         <strong>Multimodal Semantic Memory Enables Progressive Learning.</strong> When solving multimodal problems, early attempts may contain both logical and visual errors. Through feedback, the model refines its logical memory for theorem application and its visual memory to avoid perceptual traps—improving by integrating <em>where to look</em> with <em>how to reason</em>.
       </h2>
+
+      <!-- Table of Contents -->
+      <div class="toc-container">
+        <div class="toc-links">
+          <a href="#abstract">Abstract</a>
+          <span class="toc-sep">·</span>
+          <a href="#method">Method</a>
+          <span class="toc-sep">·</span>
+          <a href="#results">Results</a>
+          <span class="toc-sep">·</span>
+          <a href="#memory-analysis">Analysis</a>
+          <span class="toc-sep">·</span>
+          <a href="#case-study">Case Study</a>
+          <span class="toc-sep">·</span>
+          <a href="#ablation">Ablation</a>
+          <span class="toc-sep">·</span>
+          <a href="#BibTeX">BibTeX</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- Abstract -->
-<section class="section">
+<section class="section" id="abstract">
   <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
         <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
+        <div class="content">
           <p>
             MLLMs exhibit strong reasoning on isolated queries, yet they operate <em>de novo</em>—solving each problem independently and often repeating the same mistakes. Existing memory-augmented agents mainly store past trajectories for reuse. However, trajectory-based memory suffers from brevity bias, gradually losing essential domain knowledge. More critically, even in truly multimodal problem-solving settings, it records only a <strong>single-modality</strong> trace of past behavior, failing to preserve how visual attention and logical reasoning jointly contributed to the solution.
           </p>
@@ -110,13 +132,13 @@
 </section>
 
 <!-- Method Overview -->
-<section class="section">
+<section class="section" id="method">
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-full-width">
-        <h2 class="title is-3 has-text-centered">Method</h2>
+        <h2 class="title is-3">Method</h2>
 
-        <div class="content has-text-justified">
+        <div class="content">
           <p>
             <strong>ViLoMem</strong> is a plug-in dual-stream memory framework for multimodal reasoning, featuring a closed-loop <em>Memory Cycle</em> that enables continuous learning from reasoning and perception errors.
           </p>
@@ -140,13 +162,13 @@
 </section>
 
 <!-- Main Results -->
-<section class="section">
+<section class="section" id="results">
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-full-width">
-        <h2 class="title is-3 has-text-centered">Main Results</h2>
+        <h2 class="title is-3">Main Results</h2>
 
-        <div class="content has-text-justified">
+        <div class="content">
           <p>
             We evaluate <strong>ViLoMem</strong> across six multimodal reasoning benchmarks covering mathematical reasoning, hallucination robustness, and visual knowledge understanding.
           </p>
@@ -268,11 +290,11 @@
 </section>
 
 <!-- Memory Analysis -->
-<section class="section">
+<section class="section" id="memory-analysis">
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-full-width">
-        <h2 class="title is-3 has-text-centered">Memory Analysis</h2>
+        <h2 class="title is-3">Memory Analysis</h2>
 
         <figure class="image">
           <img src="static/images/memory_analysis.png" alt="Memory Analysis">
@@ -292,13 +314,13 @@
 </section>
 
 <!-- Cross-Model Memory Transfer -->
-<section class="section">
+<section class="section" id="cross-model">
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-full-width">
-        <h2 class="title is-3 has-text-centered">Cross-Model Memory Transfer</h2>
+        <h2 class="title is-3">Cross-Model Memory Transfer</h2>
 
-        <div class="content has-text-justified">
+        <div class="content">
           <p>
             We evaluate the reusability of dual-stream memory by conducting cross-model transfer experiments, where each solver retrieves memories generated by other models rather than its own.
           </p>
@@ -380,21 +402,20 @@
 </section>
 
 <!-- Case Study -->
-<section class="section">
+<section class="section" id="case-study">
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-full-width">
-        <h2 class="title is-3 has-text-centered">Case Study</h2>
+        <h2 class="title is-3">Case Study</h2>
 
-        <div class="content has-text-justified">
+        <div class="content">
           <p>
             We present representative cases demonstrating <strong>ViLoMem</strong>'s memory generation and retrieval process across different multimodal reasoning tasks. These examples illustrate how the dual-stream memory mechanism captures and transfers both visual and logical knowledge.
           </p>
         </div>
 
-        <figure class="image">
-          <img src="static/images/cases_showcase-1.png" alt="Case Study: Memory Generation and Retrieval">
-        </figure>
+        <!-- Dynamic Case Study Container -->
+        <div id="case-study-container"></div>
 
         <div class="content has-text-justified analysis-content">
           <p>
@@ -410,13 +431,13 @@
 </section>
 
 <!-- Ablation Study -->
-<section class="section">
+<section class="section" id="ablation">
   <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-full-width">
-        <h2 class="title is-3 has-text-centered">Ablation Study</h2>
+        <h2 class="title is-3">Ablation Study</h2>
 
-        <div class="content has-text-justified">
+        <div class="content">
           <p>
             We validate the necessity of dual-stream memory by selectively disabling each component on GPT-4.1.
           </p>
@@ -507,5 +528,7 @@
   </div>
 </footer>
 
+<script src="static/js/case_study_data.js"></script>
+<script src="static/js/case_study_renderer.js"></script>
 </body>
 </html>
