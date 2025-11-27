@@ -459,7 +459,7 @@ html {
 /* Table of Contents */
 .toc-container {
   position: fixed;
-  left: calc(50% - 480px - 200px);
+  left: calc(50% - 520px - 180px);
   top: 160px;
   width: 150px;
   padding: 0;
@@ -493,10 +493,10 @@ html {
   display: none;
 }
 
-@media screen and (min-width: 1200px) {
+@media screen and (min-width: 1280px) {
   .toc-container {
     display: block;
-    left: calc(50% - 480px - 180px);
+    left: calc(50% - 520px - 170px);
   }
 
   .hero.teaser .hero-body {
@@ -509,15 +509,15 @@ html {
   }
 }
 
-@media screen and (min-width: 1400px) {
+@media screen and (min-width: 1500px) {
   .toc-container {
-    left: calc(50% - 480px - 200px);
+    left: calc(50% - 520px - 190px);
   }
 }
 
 /* Container max width adjustment */
 .container.is-max-desktop {
-  max-width: 960px;
+  max-width: 1040px;
 }
 
 /* Highlight Box */
