@@ -148,7 +148,7 @@
           <img src="static/images/method_2-1.png" alt="ViLoMem Framework Overview">
         </figure>
 
-        <div class="content has-text-justified method-details">
+        <div class="content has-text-left method-details">
           <h3 class="title is-4">Key Components</h3>
           <ul>
             <li><strong>(a) Memory Cycle:</strong> A closed-loop learning mechanism where both logical and visual memories are retrieved and utilized by the solver. The verifier evaluates actions to filter redundant trajectories and update both memory streams.</li>
@@ -276,7 +276,7 @@
           </table>
         </div>
 
-        <div class="content has-text-justified key-findings">
+        <div class="content has-text-left key-findings">
           <h3 class="title is-4">Key Findings</h3>
           <ul>
             <li><strong>Consistent Improvements:</strong> ViLoMem achieves gains across all models and benchmarks, with particularly notable improvements on mathematical reasoning tasks.</li>
@@ -300,7 +300,7 @@
           <img src="static/images/memory_analysis.png" alt="Memory Analysis">
         </figure>
 
-        <div class="content has-text-justified analysis-content">
+        <div class="content has-text-left analysis-content">
           <p>
             <strong>(a) Memory generation and retrieval statistics</strong> show that visual errors dominate generation (59% to 93%), demonstrating that visual perception remains the primary bottleneck in multimodal reasoning. Despite this generation asymmetry, both streams contribute comparably during retrieval.
           </p>
@@ -326,72 +326,68 @@
           </p>
         </div>
 
-        <div class="columns">
-          <div class="column is-8 is-offset-2">
-            <div class="table-container">
-              <table class="table is-bordered is-hoverable is-fullwidth results-table">
-                <thead>
-                  <tr>
-                    <th>Method</th>
-                    <th>MMMU</th>
-                    <th>MathVista</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>GPT-4.1 (step)</td>
-                    <td>74.16</td>
-                    <td>74.27</td>
-                  </tr>
-                  <tr class="is-highlighted">
-                    <td><strong>GPT-4.1 (+ ViLoMem)</strong></td>
-                    <td>77.26</td>
-                    <td><strong>76.88</strong></td>
-                  </tr>
-                  <tr class="is-cross">
-                    <td>GPT-4.1 (+ ViLoMem Cross)</td>
-                    <td><strong>78.21</strong></td>
-                    <td>76.58</td>
-                  </tr>
-                  <tr class="section-divider"><td colspan="3"></td></tr>
-                  <tr>
-                    <td>Qwen3-VL-235B (step)</td>
-                    <td>75.97</td>
-                    <td>83.66</td>
-                  </tr>
-                  <tr class="is-highlighted">
-                    <td><strong>Qwen3-VL-235B (+ ViLoMem)</strong></td>
-                    <td><strong>79.40</strong></td>
-                    <td><strong>84.98</strong></td>
-                  </tr>
-                  <tr class="is-cross">
-                    <td>Qwen3-VL-235B (+ ViLoMem Cross)</td>
-                    <td>79.26</td>
-                    <td>84.21</td>
-                  </tr>
-                  <tr class="section-divider"><td colspan="3"></td></tr>
-                  <tr>
-                    <td>Qwen3-VL-8B (step)</td>
-                    <td>65.52</td>
-                    <td>77.80</td>
-                  </tr>
-                  <tr class="is-highlighted">
-                    <td><strong>Qwen3-VL-8B (+ ViLoMem)</strong></td>
-                    <td>69.90</td>
-                    <td>77.87</td>
-                  </tr>
-                  <tr class="is-cross">
-                    <td>Qwen3-VL-8B (+ ViLoMem Cross)</td>
-                    <td><strong>71.26</strong></td>
-                    <td><strong>79.20</strong></td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
+        <div class="table-container compact-table">
+          <table class="table is-bordered is-hoverable results-table">
+            <thead>
+              <tr>
+                <th>Method</th>
+                <th>MMMU</th>
+                <th>MathVista</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>GPT-4.1 (step)</td>
+                <td>74.16</td>
+                <td>74.27</td>
+              </tr>
+              <tr class="is-highlighted">
+                <td><strong>GPT-4.1 (+ ViLoMem)</strong></td>
+                <td>77.26</td>
+                <td><strong>76.88</strong></td>
+              </tr>
+              <tr class="is-cross">
+                <td>GPT-4.1 (+ ViLoMem Cross)</td>
+                <td><strong>78.21</strong></td>
+                <td>76.58</td>
+              </tr>
+              <tr class="section-divider"><td colspan="3"></td></tr>
+              <tr>
+                <td>Qwen3-VL-235B (step)</td>
+                <td>75.97</td>
+                <td>83.66</td>
+              </tr>
+              <tr class="is-highlighted">
+                <td><strong>Qwen3-VL-235B (+ ViLoMem)</strong></td>
+                <td><strong>79.40</strong></td>
+                <td><strong>84.98</strong></td>
+              </tr>
+              <tr class="is-cross">
+                <td>Qwen3-VL-235B (+ ViLoMem Cross)</td>
+                <td>79.26</td>
+                <td>84.21</td>
+              </tr>
+              <tr class="section-divider"><td colspan="3"></td></tr>
+              <tr>
+                <td>Qwen3-VL-8B (step)</td>
+                <td>65.52</td>
+                <td>77.80</td>
+              </tr>
+              <tr class="is-highlighted">
+                <td><strong>Qwen3-VL-8B (+ ViLoMem)</strong></td>
+                <td>69.90</td>
+                <td>77.87</td>
+              </tr>
+              <tr class="is-cross">
+                <td>Qwen3-VL-8B (+ ViLoMem Cross)</td>
+                <td><strong>71.26</strong></td>
+                <td><strong>79.20</strong></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
 
-        <div class="content has-text-justified analysis-content">
+        <div class="content has-text-left analysis-content">
           <p>
             Smaller models benefit most from cross-model memories: Qwen3-VL-8B achieves <strong>+1.36</strong> on MMMU and <strong>+1.33</strong> on MathVista compared to its self-generated memory, suggesting that memories from stronger models encode higher-quality error patterns. This demonstrates that dual-stream memory enables effective <strong>knowledge distillation</strong> from stronger to weaker models without fine-tuning.
           </p>
@@ -417,7 +413,7 @@
         <!-- Dynamic Case Study Container -->
         <div id="case-study-container"></div>
 
-        <div class="content has-text-justified analysis-content">
+        <div class="content has-text-left analysis-content">
           <p>
             For vision-intensive questions (e.g., traffic-light color, object localization, optical-illusion setups), visual memory provides concrete viewing strategies such as checking the actual illuminated region or isolating targets from distracting backgrounds. Attention maps concentrate on task-relevant regions, steering the solver toward correct visual evidence.
           </p>
@@ -443,55 +439,51 @@
           </p>
         </div>
 
-        <div class="columns">
-          <div class="column is-8 is-offset-2">
-            <div class="table-container">
-              <table class="table is-bordered is-hoverable is-fullwidth results-table">
-                <thead>
-                  <tr>
-                    <th>Method</th>
-                    <th>MMMU</th>
-                    <th>MathVista</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>GPT-4.1 (baseline)</td>
-                    <td>74.00</td>
-                    <td>70.40</td>
-                  </tr>
-                  <tr>
-                    <td>GPT-4.1 (step)</td>
-                    <td>74.16</td>
-                    <td>74.27</td>
-                  </tr>
-                  <tr>
-                    <td>GPT-4.1 (w/o logic memory)</td>
-                    <td>76.64</td>
-                    <td>75.59</td>
-                  </tr>
-                  <tr>
-                    <td>GPT-4.1 (w/o visual memory)</td>
-                    <td>76.88</td>
-                    <td>75.66</td>
-                  </tr>
-                  <tr class="is-highlighted">
-                    <td><strong>GPT-4.1 (+ ViLoMem)</strong></td>
-                    <td>77.26</td>
-                    <td><strong>76.88</strong></td>
-                  </tr>
-                  <tr class="is-cross">
-                    <td>GPT-4.1 (+ ViLoMem & attention)</td>
-                    <td><strong>78.21</strong></td>
-                    <td>76.87</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
+        <div class="table-container compact-table">
+          <table class="table is-bordered is-hoverable results-table">
+            <thead>
+              <tr>
+                <th>Method</th>
+                <th>MMMU</th>
+                <th>MathVista</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>GPT-4.1 (baseline)</td>
+                <td>74.00</td>
+                <td>70.40</td>
+              </tr>
+              <tr>
+                <td>GPT-4.1 (step)</td>
+                <td>74.16</td>
+                <td>74.27</td>
+              </tr>
+              <tr>
+                <td>GPT-4.1 (w/o logic memory)</td>
+                <td>76.64</td>
+                <td>75.59</td>
+              </tr>
+              <tr>
+                <td>GPT-4.1 (w/o visual memory)</td>
+                <td>76.88</td>
+                <td>75.66</td>
+              </tr>
+              <tr class="is-highlighted">
+                <td><strong>GPT-4.1 (+ ViLoMem)</strong></td>
+                <td>77.26</td>
+                <td><strong>76.88</strong></td>
+              </tr>
+              <tr class="is-cross">
+                <td>GPT-4.1 (+ ViLoMem & attention)</td>
+                <td><strong>78.21</strong></td>
+                <td>76.87</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
 
-        <div class="content has-text-justified analysis-content">
+        <div class="content has-text-left analysis-content">
           <p>
             Removing either stream consistently degrades performance, confirming that <strong>both memory types are essential</strong>. The gap between single-stream variants and the full ViLoMem model demonstrates their complementarity: the visual and logical streams capture distinct error patterns rather than redundant information. Augmenting visual memory with question-aware attention maps yields additional gains on MMMU.
           </p>
@@ -519,8 +511,8 @@
 
 <!-- Footer -->
 <footer class="footer">
-  <div class="container">
-    <div class="content has-text-centered">
+  <div class="container is-max-desktop">
+    <div class="content has-text-left">
       <p>
         Website template borrowed from <a href="https://nerfies.github.io/">Nerfies</a>.
       </p>
